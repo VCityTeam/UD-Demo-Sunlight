@@ -51,8 +51,8 @@ When changes are made to the files, the app is automatically reloaded (no need t
 
 A small test dataset is provided with this web page. You can change the data source by changing two lines in the code.
 
-Here you can change the url argument to the path to your 3DTiles' data tileset.json
-You should use the `input` 3DTiles data set you used to produce the CSV results in pySunlight
+In the `index.html` file you can change the url argument to the path to your 3DTiles' data tileset.json.
+You should use the `input` 3DTiles data set you used to produce the CSV results in pySunlight.
 
 ```javascript
 // Define the source of our 3d-tiles data
@@ -61,7 +61,7 @@ const buildingSource = new itowns.OGC3DTilesSource({
 });
 ```
 
-And here you can provide the CSV results produced by pySunlight.
+And here, still in `index.html`, you can provide the CSV results produced by pySunlight.
 
 ```javascript
 // Retrieve lighting data
